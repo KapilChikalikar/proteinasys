@@ -1,0 +1,5 @@
+name,sequence,length,molecular_weight_Da,avg_hydrophobicity,alanine_%,glycine_%,leucine_%
+Myoglobin_human,GLSDGEWQQVLNVWGKVEADIPGHGQEVLIRLFKSHPETLEKFDKFKHLK,50,5785.59,-0.6,2.0,10.0,12.0
+Hemoglobin_alpha_human,VLSPADKTNVKAAWGKVGATLAALGGGSAANVVV,34,3193.68,0.626,23.53,14.71,8.82
+Enzyme_fragment,MKAILVVLLYTFATANADTQ,20,2183.57,0.92,20.0,0.0,15.0
+Random_synthetic,MKTLLILAVAVVAGAVA,17,1640.08,2.271,29.41,5.88,17.65
